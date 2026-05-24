@@ -16,8 +16,7 @@ I’m passionate about turning ideas into clean, functional, and impactful digit
 
 📫 **Reach Me At:**  
 - 🌐 [Portfolio](https://akhileswar.vercel.app)  
-- 💼 [LinkedIn](https://www.linkedin.com/in/sathivada-akhileswar-243b66237)  
-- 📸 [Instagram](https://www.instagram.com/urs_akhileswar)
+- 💼 [LinkedIn](https://www.linkedin.com/in/sathivada-akhileswar)  
 
 ---
 
